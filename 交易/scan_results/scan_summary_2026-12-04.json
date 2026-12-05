@@ -1,0 +1,31 @@
+{
+  "scan_date": "2026-12-04",
+  "generated_at": "2026-12-04T17:14:58+08:00",
+  "time_source": "HTTP Date：https://www.qq.com/?_=987805679",
+  "data_source": "新浪财经名单与腾讯公开前复权日线（沪深京A股，前复权日线）",
+  "universe_after_st_exclusion": 5386,
+  "successful_downloads": 5386,
+  "failed_downloads": 0,
+  "insufficient_history_or_suspended": 363,
+  "download_coverage_pct": 100.0,
+  "matched_before_top_limit": 75,
+  "written_rows": 75,
+  "elapsed_seconds": 118.6,
+  "failures": [],
+  "filters": {
+    "exclude_st_and_delisting": true,
+    "min_history_bars": 45,
+    "min_average_amount_5d_cny": 30000000,
+    "close_above_ma20": true,
+    "ma5_rising": true,
+    "ma5_at_least_0_995_ma10": true,
+    "return_3d_min_pct": 2.5,
+    "max_daily_gain_within_3d_min_pct": 3.5,
+    "volume_3d_vs_prior_10d_min": 1.15,
+    "max_distance_from_20d_high_pct": -7.0,
+    "prior_drawdown_max_pct": -4.0
+  },
+  "similarity": "与两张截图各自20日窗口比较；0.8×价格路径相关系数+0.2×成交量路径相关系数，负分截为0，乘100。不是上涨概率。",
+  "csv": "E:\\KimiData\\kimi\\Workspaces\\交易\\scan_results\\pattern_matches_2026-12-04.csv",
+  "excel": "E:\\每日特定曲线盯盘1\\每日特定曲线_20261204_1714.xlsx"
+}

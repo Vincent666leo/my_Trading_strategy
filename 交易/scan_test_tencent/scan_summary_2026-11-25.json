@@ -1,0 +1,29 @@
+{
+  "scan_date": "2026-11-25",
+  "generated_at": "2026-11-26T13:07:16+08:00",
+  "data_source": "东方财富公开行情接口（沪深京A股，前复权日线）",
+  "universe_after_st_exclusion": 2,
+  "successful_downloads": 2,
+  "failed_downloads": 0,
+  "insufficient_history_or_suspended": 0,
+  "download_coverage_pct": 100.0,
+  "matched_before_top_limit": 1,
+  "written_rows": 1,
+  "elapsed_seconds": 16.6,
+  "failures": [],
+  "filters": {
+    "exclude_st_and_delisting": true,
+    "min_history_bars": 45,
+    "min_average_amount_5d_cny": 30000000,
+    "close_above_ma20": true,
+    "ma5_rising": true,
+    "ma5_at_least_0_995_ma10": true,
+    "return_3d_min_pct": 2.5,
+    "max_daily_gain_within_3d_min_pct": 3.5,
+    "volume_3d_vs_prior_10d_min": 1.15,
+    "max_distance_from_20d_high_pct": -7.0,
+    "prior_drawdown_max_pct": -4.0
+  },
+  "similarity": "与两张截图各自20日窗口比较；0.8×价格路径相关系数+0.2×成交量路径相关系数，负分截为0，乘100。不是上涨概率。",
+  "csv": "E:\\KimiData\\kimi\\Workspaces\\交易\\scan_test_tencent\\pattern_matches_2026-11-25.csv"
+}
